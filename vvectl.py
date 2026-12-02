@@ -482,6 +482,8 @@ class TaskTray:
                     logger.info('unset limit')
                     self.limit = self.vram_mb
                     self.top_vram = 0.0
+                else:
+                    self.limit = self.vram_limit_mb
 
             self.top_process_name = top_process_name
 
